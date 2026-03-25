@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cardápio - Lanchonete Sabor Estelar</title>
+    <style>
+       
+        body {
+            background: linear-gradient(135deg, #1a0b2e 0%, #3b185f 100%);
+            color: #f0e6ff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+
+        
+        .container {
+            background-color: rgba(255, 255, 255, 0.1);
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 30px;
+            border: 2px solid #a366ff;
+            border-radius: 15px;
+        }
+
+        
+        h1 {
+            text-align: center;
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #ffd700;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            text-shadow: 2px 2px 5px rgba(0,0,0,0.5);
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            text-align: center;
+            font-size: 1.2rem;
+            font-style: italic;
+            word-spacing: 5px;
+            line-height: 1.5;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: #a366ff;
+            text-decoration: underline;
+            text-decoration-color: #ffd700;
+        }
+
+       
+        ul.combos {
+            background-color: rgba(0, 0, 0, 0.2);
+            padding: 20px 40px;
+            border-left: 5px solid #ffd700;
+            list-style-type: square;
+            list-style-position: inside;
+            line-height: 1.8;
+        }
+
+        ul.combos li span {
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+        
+        table.menu-table {
+            width: 100%;
+            border-collapse: collapse;
+            table-layout: fixed;
+            margin-top: 20px;
+        }
+
+        table.menu-table caption {
+            caption-side: bottom;
+            font-size: 0.9rem;
+            color: #b3b3b3;
+            margin-top: 10px;
+            text-align: right;
+        }
+
+        th, td {
+            border: 1px solid #a366ff;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: rgba(163, 102, 255, 0.3);
+            text-transform: uppercase;
+            font-weight: bold;
+        }
+
+        td.price {
+            text-align: center;
+            font-weight: bold;
+            color: #ffd700;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1> Spacial Burger </h1>
+            <p class="subtitle">Uma explosão de sabor em cada mordida!</p>
+        </header>
+
+        <section>
+            <h2>Nossos Combos (Mais Pedidos)</h2>
+            <ul class="combos">
+                <li><span>Combo Supernova:</span> Hambúrguer Duplo + Fritas Rústicas + Refri 500ml</li>
+                <li><span>Combo Meteoro:</span> Hambúrguer de Frango + Anéis de Cebola + Suco Natural</li>
+                <li><span>Combo Buraco Negro:</span> Triple Burger (Escuro) + Fritas com Cheddar + Milkshake</li>
+                <li><span>Combo Estrela Cadente (Vegano):</span> Burger de Falafel + Chips de Batata Doce + Chá Gelado</li>
+                <li><span>Combo Apollo (Kids):</span> Mini Burger + Fritas Sorriso + Suco de Uva + Brinquedo Surpresa</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Cardápio Individual</h2>
+            <table class="menu-table">
+            
+                <thead>
+                    <tr>
+                        <th>Item</th>
+                        <th>Descrição</th>
+                        <th>Preço (R$)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Burger Galáctico</td>
+                        <td>Pão brioche, blend 180g, queijo prato, maionese da casa.</td>
+                        <td class="price">25,00</td>
+                    </tr>
+                    <tr>
+                        <td>Hot Dog Lunar</td>
+                        <td>Pão australiano, salsicha artesanal, purê, bacon e cheddar.</td>
+                        <td class="price">22,00</td>
+                    </tr>
+                    <tr>
+                        <td>Porção Via Láctea</td>
+                        <td>Batata frita palito coberta com muito queijo e bacon.</td>
+                        <td class="price">30,00</td>
+                    </tr>
+                    <tr>
+                        <td>Anéis de Saturno</td>
+                        <td>Porção de anéis de cebola empanados e crocantes (acompanha molho barbecue).</td>
+                        <td class="price">24,00</td>
+                    </tr>
+                    <tr>
+                        <td>Milkshake Nebulosa</td>
+                        <td>Sorvete de baunilha, calda de amora e chantilly.</td>
+                        <td class="price">18,00</td>
+                    </tr>
+                    <tr>
+                        <td>Brownie Cósmico</td>
+                        <td>Brownie de chocolate meio amargo com nozes e bola de sorvete de creme.</td>
+                        <td class="price">16,00</td>
+                    </tr>
+                    <tr>
+                        <td>Bebidas (Lata/Água)</td>
+                        <td>Refrigerantes variados 350ml, sucos em lata ou água mineral (com/sem gás).</td>
+                        <td class="price">6,00</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+</body>
+</html>
